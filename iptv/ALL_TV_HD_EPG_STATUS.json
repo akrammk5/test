@@ -1,18 +1,19 @@
 {
   "playlist_channels": 155,
-  "guide_channels_with_real_schedule": 31,
-  "real_programmes": 2133,
-  "xml_bytes": 754246,
-  "gz_bytes": 76839,
+  "guide_channels_with_real_schedule": 32,
+  "real_programmes": 2227,
+  "xml_bytes": 782043,
+  "gz_bytes": 81212,
   "window_utc": [
-    "2026-12-16T11:29:16.245438+00:00",
-    "2026-12-18T14:29:16.245438+00:00"
+    "2026-12-17T06:57:27.109905+00:00",
+    "2026-12-19T09:57:27.109905+00:00"
   ],
   "mapped_channels": [
     "Al Jazeera Arabic",
     "Al Jazeera English",
     "Al Arabiya",
     "Sky News Arabia",
+    "Asharq News",
     "France 24 Arabic",
     "France 24 French",
     "France 24 English",
@@ -51,7 +52,6 @@
     "Al Araby TV",
     "Al Araby TV 2",
     "Al Hadath",
-    "Asharq News",
     "Asharq Documentary",
     "Asharq Discovery",
     "CNBC Arabia",
