@@ -1,12 +1,12 @@
 {
   "playlist_channels": 155,
   "guide_channels_with_real_schedule": 32,
-  "real_programmes": 1906,
-  "xml_bytes": 672781,
-  "gz_bytes": 63800,
+  "real_programmes": 2213,
+  "xml_bytes": 760550,
+  "gz_bytes": 72588,
   "window_utc": [
-    "2026-12-21T07:43:48.796957+00:00",
-    "2026-12-23T10:43:48.796957+00:00"
+    "2026-12-22T07:21:37.960471+00:00",
+    "2026-12-24T10:21:37.960471+00:00"
   ],
   "mapped_channels": [
     "Al Jazeera Arabic",
