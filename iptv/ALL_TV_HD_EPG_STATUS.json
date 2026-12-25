@@ -1,12 +1,12 @@
 {
   "playlist_channels": 155,
-  "guide_channels_with_real_schedule": 32,
-  "real_programmes": 2167,
-  "xml_bytes": 733938,
-  "gz_bytes": 71569,
+  "guide_channels_with_real_schedule": 31,
+  "real_programmes": 1978,
+  "xml_bytes": 670947,
+  "gz_bytes": 66012,
   "window_utc": [
-    "2026-12-24T07:30:00.672002+00:00",
-    "2026-12-26T10:30:00.672002+00:00"
+    "2026-12-25T07:41:17.709473+00:00",
+    "2026-12-27T10:41:17.709473+00:00"
   ],
   "mapped_channels": [
     "Al Jazeera Arabic",
@@ -18,7 +18,6 @@
     "France 24 French",
     "France 24 English",
     "DW English",
-    "Tagesschau 24",
     "Das Erste (ARD)",
     "FIFA+ English",
     "CBS Sports Golazo",
@@ -66,6 +65,7 @@
     "Al Ghad TV",
     "Euronews French",
     "Euronews English",
+    "Tagesschau 24",
     "Canal 24 Horas (RTVE)",
     "TV5MONDE Chefs",
     "Africanews French",
