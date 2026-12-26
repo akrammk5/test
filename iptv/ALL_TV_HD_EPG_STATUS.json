@@ -1,12 +1,12 @@
 {
   "playlist_channels": 155,
-  "guide_channels_with_real_schedule": 31,
-  "real_programmes": 1978,
-  "xml_bytes": 670947,
-  "gz_bytes": 66012,
+  "guide_channels_with_real_schedule": 32,
+  "real_programmes": 2091,
+  "xml_bytes": 686835,
+  "gz_bytes": 64506,
   "window_utc": [
-    "2026-12-25T07:41:17.709473+00:00",
-    "2026-12-27T10:41:17.709473+00:00"
+    "2026-12-26T07:08:59.732108+00:00",
+    "2026-12-28T10:08:59.732108+00:00"
   ],
   "mapped_channels": [
     "Al Jazeera Arabic",
@@ -39,7 +39,8 @@
     "Motorvision",
     "Deluxe Music",
     "B4U Music",
-    "9X Jhakaas"
+    "9X Jhakaas",
+    "Quran TV"
   ],
   "not_in_source": [
     "AL24 News",
@@ -164,7 +165,6 @@
     "Sharjah Radio Quran",
     "Alquran",
     "Peace TV English",
-    "Quran TV",
     "The Islamic Network"
   ],
   "source": "https://epg.pw/xmltv/epg.xml.gz"
